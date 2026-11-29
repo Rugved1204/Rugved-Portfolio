@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-zinc-50 font-sans text-zinc-700 antialiased transition-colors duration-300 dark:bg-ink-950 dark:text-zinc-300;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-zinc-900 dark:text-white;
+  }
+
+  ::selection {
+    @apply bg-indigo-500/25 text-zinc-900 dark:text-white;
+  }
+
+  :focus-visible {
+    @apply rounded-md outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-zinc-50 dark:ring-offset-ink-950;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply relative py-20 sm:py-28;
+  }
+
+  .card {
+    @apply rounded-2xl border border-zinc-200/80 bg-white/80 shadow-soft backdrop-blur-sm transition-all duration-300 dark:border-white/[0.08] dark:bg-ink-900/70 dark:shadow-none;
+  }
+
+  .card-hover {
+    @apply hover:-translate-y-1 hover:border-indigo-300/70 hover:shadow-glow dark:hover:border-indigo-400/30;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full border border-zinc-200 bg-zinc-100/80 px-3 py-1 text-xs font-medium text-zinc-700 transition-colors dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-300 active:scale-[0.97];
+  }
+
+  .btn-primary {
+    @apply btn bg-zinc-900 text-white shadow-lg shadow-indigo-500/20 hover:bg-indigo-600 dark:bg-white dark:text-zinc-900 dark:hover:bg-indigo-400 dark:hover:text-white;
+  }
+
+  .btn-ghost {
+    @apply btn border border-zinc-300 bg-white/60 text-zinc-800 backdrop-blur hover:border-indigo-400 hover:text-indigo-600 dark:border-white/15 dark:bg-white/[0.03] dark:text-zinc-100 dark:hover:border-indigo-400/60 dark:hover:text-indigo-300;
+  }
+
+  .icon-btn {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white/70 text-zinc-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-indigo-400 hover:text-indigo-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300 dark:hover:border-indigo-400/60 dark:hover:text-indigo-300;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 bg-[length:200%_auto] bg-clip-text text-transparent animate-gradient-x;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm text-zinc-900 placeholder-zinc-400 transition focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-500/15 dark:border-white/10 dark:bg-ink-800 dark:text-white dark:placeholder-zinc-500;
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: linear-gradient(to right, rgb(113 113 122 / 0.12) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(113 113 122 / 0.12) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .mask-radial {
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 40%, transparent 100%);
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 40%, transparent 100%);
+  }
+
+  .mask-fade-x {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  }
+}
