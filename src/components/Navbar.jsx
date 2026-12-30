@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Download, Menu, Moon, Sun, X } from 'lucide-react'
-import { navLinks, profile } from '../data/profile.js'
+import { lenses, navLinks, profile } from '../data/profile.js'
 import { useActiveSection } from '../hooks/useActiveSection.js'
+import { useLens } from '../hooks/useLens.jsx'
 import { useTheme } from '../hooks/useTheme.js'
 
 const sectionIds = navLinks.map((link) => link.id)
@@ -13,7 +14,7 @@ function ThemeToggle({ theme, toggle }) {
     <button
       type="button"
       onClick={toggle}
-      className="icon-btn relative overflow-hidden"
+      className="grid h-11 w-11 place-items-center overflow-hidden rounded-lg hover:text-accent"
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       title={isDark ? 'Light mode' : 'Dark mode'}
     >
@@ -37,6 +38,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
   const active = useActiveSection(sectionIds)
   const { theme, toggle } = useTheme()
+  const { lens, setLens } = useLens()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 16)
@@ -56,40 +58,31 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled || open
-          ? 'border-b border-zinc-200/70 bg-zinc-50/80 backdrop-blur-xl dark:border-white/[0.06] dark:bg-ink-950/75'
+          ? 'border-b border-line bg-paper'
           : 'border-b border-transparent'
       }`}
     >
       <nav className="container-x flex h-16 items-center justify-between" aria-label="Main">
+        <div className="flex items-center gap-3">
         <a href="#top" className="group flex items-center gap-2.5" aria-label={`${profile.name}, back to top`}>
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 font-display text-sm font-bold text-white shadow-lg shadow-indigo-500/30 transition-transform duration-300 group-hover:rotate-6">
-            RG
-          </span>
-          <span className="hidden font-display text-base font-semibold text-zinc-900 dark:text-white sm:block">
-            Rugved Gaikwad
-          </span>
+          <span className="whitespace-nowrap font-display text-[15px] font-bold sm:text-lg">{profile.name}</span>
         </a>
+          {lens && (
+            <button type="button" onClick={() => setLens(null)} className="inline-flex min-h-9 items-center gap-1 rounded-md bg-accent px-2.5 text-sm font-medium text-surface" aria-label={`Showing ${lenses[lens].label} view. Show everything`}>
+              {lenses[lens].label} <X className="h-3.5 w-3.5" />
+            </button>
+          )}
+        </div>
 
-        <ul className="hidden items-center gap-1 rounded-full border border-zinc-200/70 bg-white/60 p-1 backdrop-blur dark:border-white/[0.08] dark:bg-white/[0.03] lg:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {navLinks.map((link) => {
             const isActive = active === link.id
             return (
               <li key={link.id} className="relative">
-                {isActive && (
-                  <motion.span
-                    layoutId="nav-pill"
-                    className="absolute inset-0 rounded-full bg-zinc-900 dark:bg-white"
-                    transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                  />
-                )}
                 <a
                   href={`#${link.id}`}
                   aria-current={isActive ? 'true' : undefined}
-                  className={`relative z-10 block rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
-                    isActive
-                      ? 'text-white dark:text-zinc-900'
-                      : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white'
-                  }`}
+                  className={`block px-3 py-2 text-[15px] font-medium transition-colors hover:text-accent ${isActive ? 'text-accent' : 'text-muted'}`}
                 >
                   {link.label}
                 </a>
@@ -100,13 +93,13 @@ export default function Navbar() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle theme={theme} toggle={toggle} />
-          <a href={profile.resumeUrl} download className="btn-primary hidden !py-2 sm:inline-flex">
+          <a href={profile.resumeUrl} download className="btn-primary hidden !min-h-10 !px-4 sm:inline-flex">
             <Download className="h-4 w-4" />
             Resume
           </a>
           <button
             type="button"
-            className="icon-btn lg:hidden"
+            className="grid h-11 w-11 place-items-center rounded-lg lg:hidden"
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -139,13 +132,10 @@ export default function Navbar() {
                     href={`#${link.id}`}
                     onClick={() => setOpen(false)}
                     className={`flex items-center justify-between rounded-xl px-4 py-3 font-display text-lg font-medium transition-colors ${
-                      active === link.id
-                        ? 'bg-zinc-900 text-white dark:bg-white dark:text-zinc-900'
-                        : 'text-zinc-700 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-white/5'
+                      active === link.id ? 'text-accent' : 'hover:bg-surface'
                     }`}
                   >
                     {link.label}
-                    <span className="font-mono text-xs opacity-50">0{i + 1}</span>
                   </a>
                 </motion.li>
               ))}

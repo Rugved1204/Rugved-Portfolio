@@ -1,6 +1,6 @@
-# Rugved Gaikwad — Portfolio
+# Rugved Gaikwad: Portfolio
 
-Personal portfolio built with **React 18**, **Vite**, **Tailwind CSS** and **Framer Motion**.
+Built with React 18, Vite, Tailwind CSS and Framer Motion.
 
 ## Run it
 
@@ -8,31 +8,33 @@ Requires Node.js 18 or newer.
 
 ```bash
 npm install
-npm run dev       # local dev server at http://localhost:5173
-npm run build     # production build in dist/
-npm run preview   # serve the production build
+npm run dev
+npm run build
 ```
 
 ## Edit content
 
-Everything shown on the page (summary, skills, experience, projects, certifications, achievements, links) lives in
-[`src/data/profile.js`](src/data/profile.js). The downloadable resume is `public/Rugved-Gaikwad-Resume.pdf`; replace
-that file to update it.
+All text lives in `src/data/profile.js`. The resume is `public/Rugved-Gaikwad-Resume.pdf`.
 
-## Before deploying
+## The challenge
 
-1. Set `VITE_SITE_URL` in `.env` to the real URL the site will live at (for example your Vercel or Netlify domain).
-   It feeds the canonical link, Open Graph and Twitter tags, JSON-LD, `robots.txt` and `sitemap.xml`.
-2. `npm run build`, then deploy the `dist/` folder. On Vercel or Netlify, just import the repo: build command
-   `npm run build`, output directory `dist`.
+Questions are in `src/data/challenge.js`. To remove the game, delete `<Challenge />` from `src/App.jsx` and its link in
+`src/components/Hero.jsx`.
 
-## What's included
+## Links for each kind of role
 
-- Sections: hero, highlights, about + education, skills, experience, projects (filterable), certifications,
-  achievements, resume download, contact
-- Dark mode with no flash on load; follows the OS setting until the visitor picks one
-- Scroll-triggered animations, animated counters, scroll progress bar; all respect `prefers-reduced-motion`
-- SEO: meta description, canonical, Open Graph / Twitter cards with a 1200×630 share image, `Person` JSON-LD,
-  generated `robots.txt` and `sitemap.xml`, semantic landmarks, skip link
-- Contact form opens the visitor's email app (no backend needed). To receive messages directly instead, point the
-  form at a service like Formspree.
+These open on the matching side of the portfolio:
+
+- `/?role=software`
+- `/?role=data`
+- `/?role=marketing`
+
+## Adding images
+
+Put screenshots in `public/` and set `image: '/file.png'` on a project in `profile.js`.
+For your photo in the hero, set `photo: '/me.jpg'` on `profile`.
+
+## Deploying
+
+Set `VITE_SITE_URL` in `.env` to the live URL, then deploy. On Vercel or Netlify the build command is
+`npm run build` and the output folder is `dist`.

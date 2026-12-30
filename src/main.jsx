@@ -1,3 +1,5 @@
+import '@fontsource-variable/bricolage-grotesque'
+import '@fontsource-variable/instrument-sans'
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'

@@ -1,177 +1,92 @@
-// All portfolio content lives here. Edit this file to update the site.
-
 export const profile = {
   name: 'Rugved Gaikwad',
-  firstName: 'Rugved',
-  title: 'Data Engineer',
-  roles: [
-    'reliable data pipelines',
-    'SQL data quality checks',
-    'analytics on Microsoft Fabric',
-    'full-stack web apps',
-  ],
-  summary:
-    'Computer Engineering graduate and Microsoft Certified Fabric Analytics Engineer Associate with hands-on experience in SQL, Python, data pipelines, data quality and cloud technologies. I enjoy the unglamorous parts that keep data trustworthy: validation, monitoring, troubleshooting and root cause analysis.',
+  title: 'Computer Engineer',
   location: 'Pune, India',
   email: 'rugvedgkwd12@gmail.com',
   phone: '+91 7083613433',
   phoneHref: 'tel:+917083613433',
-  availability: 'Immediately available for full-time roles',
-  relocation: 'Open to relocation and flexible work arrangements',
   resumeUrl: '/Rugved-Gaikwad-Resume.pdf',
+  photo: '',
 }
 
 export const socials = {
   linkedin: 'https://www.linkedin.com/in/rugvedgaikwad',
   github: 'https://github.com/Rugved1204',
   leetcode: 'https://leetcode.com/u/Rugved1204/',
-  cloudSkills:
-    'https://www.cloudskillsboost.google/public_profiles/78d98f21-493e-4a51-bfdb-f2fd8f616d07',
+  cloudSkills: 'https://www.cloudskillsboost.google/public_profiles/78d98f21-493e-4a51-bfdb-f2fd8f616d07',
 }
 
-export const stats = [
-  { value: 9.1, decimals: 2, suffix: '', label: 'CGPA out of 10' },
-  { value: 2, suffix: '', label: 'Professional certifications' },
-  { value: 2, suffix: '', label: 'Research papers published' },
-  { value: 90, suffix: '%', label: 'Mentor rating at internship' },
-]
+const drive = (id) => `https://drive.google.com/file/d/${id}/view`
 
-export const education = [
-  {
-    degree: 'Bachelor of Engineering in Computer Engineering',
-    school: 'Ajeenkya DY Patil School of Engineering, Pune',
-    period: 'May 2022 – Jun 2026',
-    score: 'CGPA 9.10 / 10',
-  },
-  {
-    degree: 'Higher Secondary (HSC)',
-    school: 'Creative Public School and Jr. College, Pune',
-    period: 'Mar 2022',
-    score: '79.00%',
-  },
-  {
-    degree: 'Secondary School (SSC)',
-    school: 'Sant Dnyaneshwar English Medium School, Pune',
-    period: 'Mar 2020',
-    score: '87.40%',
-  },
-]
+export const certificatesFolder = 'https://drive.google.com/drive/folders/1QiJbCXNOz_ikIawMZNb7HZnRjbDmLSbP'
 
-export const languages = [
-  { name: 'English', level: 'Fluent' },
-  { name: 'German', level: 'B2' },
-  { name: 'Hindi', level: 'Native' },
-  { name: 'Marathi', level: 'Native' },
-]
+export const lenses = {
+  software: {
+    label: 'Software',
+    line: 'I build software,',
+    intro:
+      'Computer engineer who builds web and mobile apps with React, Node.js and React Native, from REST APIs to the screens people use.',
+  },
+  data: {
+    label: 'Data',
+    line: 'read the data',
+    intro:
+      'Computer engineer and Microsoft Certified Fabric Analytics Engineer. I clean, validate and analyse data with Python, SQL and Power BI.',
+  },
+  marketing: {
+    label: 'Marketing',
+    line: 'and get it found.',
+    intro:
+      'Computer engineer working in SEO. I handle off-page SEO and content for seven client accounts, and before that I ran e-commerce SEO and social media for clients.',
+  },
+}
 
-export const skillGroups = [
-  {
-    id: 'data',
-    title: 'Data Engineering & Analytics',
-    icon: 'workflow',
-    skills: [
-      'ETL / ELT',
-      'Data Pipelines',
-      'Data Cleaning',
-      'Data Transformation',
-      'Data Validation',
-      'EDA',
-      'Power BI',
-      'DAX',
-    ],
-  },
-  {
-    id: 'lang',
-    title: 'Programming',
-    icon: 'code',
-    skills: ['Python', 'SQL / T-SQL', 'Java', 'JavaScript', 'HTML', 'CSS'],
-  },
-  {
-    id: 'cloud',
-    title: 'Microsoft & Cloud',
-    icon: 'cloud',
-    skills: ['Microsoft Fabric', 'Microsoft Azure', 'Google Cloud Platform', 'BigQuery'],
-  },
-  {
-    id: 'db',
-    title: 'Databases & Development',
-    icon: 'database',
-    skills: ['MySQL', 'SQLite', 'MongoDB', 'Database Design', 'REST APIs', 'React', 'Node.js', 'Express.js'],
-  },
-  {
-    id: 'ops',
-    title: 'Systems & Tooling',
-    icon: 'server',
-    skills: [
-      'Linux (Ubuntu, Red Hat)',
-      'Windows Server 2016',
-      'Networking',
-      'Git & GitHub',
-      'VS Code',
-      'Wireshark',
-      'Figma',
-    ],
-  },
-  {
-    id: 'core',
-    title: 'Core Competencies',
-    icon: 'brain',
-    skills: [
-      'Data Structures & Algorithms',
-      'OOP',
-      'DBMS',
-      'Operating Systems',
-      'Root Cause Analysis',
-      'Troubleshooting',
-      'Agile',
-    ],
-  },
-]
+export const defaultIntro =
+  "I'm Rugved, a computer engineer from Pune. I've interned in data science and digital marketing, I currently work in SEO, and I build web and mobile apps."
 
-export const marquee = [
-  'Python',
-  'SQL',
-  'Microsoft Fabric',
-  'Power BI',
-  'DAX',
-  'Pandas',
-  'Azure',
-  'GCP',
-  'BigQuery',
-  'MySQL',
-  'MongoDB',
-  'React',
-  'Node.js',
-  'Linux',
-  'Git',
-  'NLTK',
+export const facts = [
+  { value: '3', label: 'internships across data, marketing and SEO' },
+  { value: '7', label: 'client accounts in my current SEO role' },
+  { value: '2', label: 'published research papers' },
+  { value: 'Finalist', label: 'Smart India Hackathon' },
 ]
 
 export const experience = [
   {
-    role: 'Data Science Intern',
-    company: 'iGuru Consultancy Services LLP',
-    location: 'Pune, India',
-    period: 'Jan 2025 – Apr 2025',
-    highlights: ['90% mentor rating', 'Letter of Recommendation', '50+ hours hands-on'],
+    role: 'SEO Analyst Intern',
+    company: 'Tru Performance, Pune',
+    period: 'Oct 2026 – Present',
+    lens: ['marketing', 'data', 'software'],
     points: [
-      'Performed data cleaning, preprocessing, transformation and exploratory data analysis with Python, Pandas and Matplotlib to surface patterns, inconsistencies and actionable insights.',
-      'Ran a full EDA on a Malaysian web-platform dataset, then documented and presented the findings, which earned a Letter of Recommendation.',
-      'Built a WhatsApp chat sentiment analysis project using NLP and visualisation tools.',
-      'Wrote reusable, documented Python scripts for data processing and kept them under version control on GitHub.',
+      'Own off-page SEO and content across seven client accounts.',
+      'Build GA4 reports on website traffic and performance.',
+      'Create interactive web tools, brand kits and company PDFs.',
     ],
-    link: { label: 'Internship repository', href: 'https://github.com/Rugved1204/Data-Science-Internship' },
   },
   {
-    role: 'Technical Analyst Training',
-    company: 'Professional training program',
-    location: '',
-    period: 'Training',
-    highlights: ['Windows Server', 'Linux', 'Azure'],
+    role: 'Digital Marketing Intern (SEO & Content)',
+    company: 'Fibonce Tech Solutions, Pune',
+    period: 'Aug 2025 – Mar 2026',
+    lens: ['marketing'],
     points: [
-      'Hands-on work with networking fundamentals, Linux commands and Windows Server administration.',
-      'Worked with Microsoft Azure, storage systems and system administration concepts.',
-      'Built a practical understanding of troubleshooting, system operations and infrastructure management in SLA-driven settings.',
+      'Handled SEO and social media marketing for four to five clients, mostly e-commerce SEO.',
+      'Managed client LinkedIn and Instagram accounts.',
+      'Ran the graphic design and digital marketing work.',
+    ],
+  },
+  {
+    role: 'Data Science Intern',
+    company: 'iGurus Consultancy Services LLP, Pune',
+    period: 'Jan 2025 – Mar 2025',
+    lens: ['data'],
+    points: [
+      'Analysed a Malaysian web-platform dataset end to end and presented the findings, which earned a Letter of Recommendation.',
+      'Cleaned, transformed and explored data with Python, Pandas and Matplotlib.',
+      'Finished with a 90% mentor rating.',
+    ],
+    links: [
+      { label: 'Certificate', href: drive('1y8nDKGuSQp28w1_ezsCvAJP3UKPnVcOy') },
+      { label: 'Internship repository', href: 'https://github.com/Rugved1204/Data-Science-Internship' },
     ],
   },
 ]
@@ -179,121 +94,125 @@ export const experience = [
 export const projects = [
   {
     title: 'Data Pipeline Monitoring & Quality Platform',
-    category: 'Data Engineering',
-    featured: true,
+    lens: ['data'],
     description:
-      'An end-to-end ELT pipeline that takes dirty CSV data through a staging-to-curated warehouse, with SQL quality gates and run logging at every step.',
-    points: [
-      'Staging-to-curated warehouse architecture to ingest, transform, clean and validate dirty CSV data.',
-      'SQL checks for missing values, duplicates, invalid dates, wrong data types, referential integrity and row reconciliation.',
-      'Pipeline and data-quality logging that tracks run status, rejected records and critical issues.',
-      'Simulated an upstream schema-drift incident, ran the root cause analysis, added resilient parsing and verified later runs.',
-    ],
-    tech: ['Python', 'SQL / T-SQL', 'SQLite', 'Power BI'],
-    github: 'https://github.com/Rugved1204/Data-Pipeline-Monitoring-Quality-Platform',
-    accent: 'from-indigo-500 via-violet-500 to-cyan-400',
-    icon: 'workflow',
+      'Takes messy CSV files through a staging-to-curated warehouse, with SQL quality checks and logging at every step. I simulated a schema change upstream, traced the failure and made the parser survive it.',
+    tech: ['Python', 'SQL', 'SQLite', 'Power BI'],
+    href: 'https://github.com/Rugved1204/Data-Pipeline-Monitoring-Quality-Platform',
+    visual: 'pipeline',
+    image: '',
   },
   {
-    title: 'Chat-Based Sentiment Analysis',
-    category: 'Data Science',
+    title: 'Property Management System',
+    lens: ['software'],
     description:
-      'An NLP tool that classifies WhatsApp messages as positive, negative or neutral and turns chat history into visual insights.',
-    points: [
-      'Extracts structured data from exported .txt chats, then cleans, tokenizes and removes stopwords.',
-      'Classifies sentiment per message and analyses message patterns over time.',
-      'Visualises the results with Pandas, Matplotlib and Seaborn.',
-    ],
-    tech: ['Python', 'NLP', 'NLTK', 'Pandas', 'Matplotlib'],
-    github: 'https://github.com/Rugved1204/WhatsApp-Sentiment-Explorer',
-    accent: 'from-emerald-500 via-teal-500 to-cyan-400',
-    icon: 'message',
+      'A MERN web app for adding, viewing, updating and managing property listings, with user authentication and a REST API behind it.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB'],
+    href: 'https://github.com/Rugved1204/Full-Stack-Property-Management-System',
+    visual: 'listings',
+    image: '',
   },
   {
-    title: 'Full-Stack Property Management System',
-    category: 'Full-Stack',
+    title: 'RentManager',
+    lens: ['software'],
     description:
-      'A MERN web app for adding, viewing, updating and managing property listings, with authentication and a responsive UI.',
-    points: [
-      'RESTful APIs in Node.js and Express.js backed by MongoDB.',
-      'User authentication and full CRUD, wired into a React front end.',
-      'Responsive interface built with React, HTML and CSS.',
-    ],
-    tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JavaScript'],
-    github: 'https://github.com/Rugved1204/Full-Stack-Property-Management-System',
-    accent: 'from-amber-400 via-orange-500 to-rose-500',
-    icon: 'building',
+      'An Android app I built for a family member to keep track of rental properties, tenants and rent collection.',
+    tech: ['React Native', 'Expo'],
+    href: '',
+    visual: 'phone',
+    image: '',
+  },
+  {
+    title: 'WhatsApp Sentiment Explorer',
+    lens: ['data'],
+    description:
+      'Reads an exported chat, labels each message positive, negative or neutral, and charts how the conversation changes over time.',
+    tech: ['Python', 'NLTK', 'Pandas', 'Matplotlib'],
+    href: 'https://github.com/Rugved1204/WhatsApp-Sentiment-Explorer',
+    visual: 'sentiment',
+    image: '',
+  },
+  {
+    title: 'Meridian Diagnostics',
+    lens: ['software'],
+    description:
+      'A pathology lab website with multi-test booking, PDF reports generated in the browser and an admin dashboard.',
+    tech: ['React', 'TypeScript', 'Tailwind CSS'],
+    href: '',
+    visual: 'tubes',
+    image: '',
+  },
+  {
+    title: "A graphic designer's portfolio",
+    lens: ['software', 'marketing'],
+    description:
+      'A freelance site presenting 27 projects across 13 categories, with a custom lightbox and carousel.',
+    tech: ['React', 'TypeScript', 'Framer Motion'],
+    href: '',
+    visual: 'gallery',
+    image: '',
+  },
+  {
+    title: 'This portfolio',
+    lens: ['software', 'marketing'],
+    description:
+      'Built to be found as well as read: structured data, share cards, a generated sitemap, and a view for each kind of role.',
+    tech: ['React', 'Vite', 'JSON-LD', 'Technical SEO'],
+    href: '',
+    visual: 'lines',
+    image: '',
   },
 ]
 
+export const skills = {
+  software: ['JavaScript', 'TypeScript', 'React', 'React Native', 'Node.js', 'Express', 'REST APIs', 'Java', 'MongoDB', 'Git', 'Linux'],
+  data: ['Python', 'SQL', 'Pandas', 'Power BI', 'DAX', 'Microsoft Fabric', 'ETL / ELT', 'Data validation', 'BigQuery', 'MySQL'],
+  marketing: ['Off-page SEO', 'E-commerce SEO', 'SEO content', 'Social media marketing', 'Google Analytics 4', 'Search Console', 'Google Ads', 'WordPress', 'Graphic design', 'Figma'],
+}
+
 export const certifications = [
-  {
-    name: 'Fabric Analytics Engineer Associate (DP-600)',
-    issuer: 'Microsoft',
-    status: 'Completed',
-    description: 'Designing, building and deploying analytics solutions on Microsoft Fabric: lakehouses, warehouses, semantic models and Power BI.',
-    mark: 'MS',
-    color: 'from-sky-500 to-blue-600',
-  },
-  {
-    name: 'Oracle Database@AWS Certified Architect Professional',
-    issuer: 'Oracle',
-    status: 'Completed',
-    description: 'Architecting and running Oracle Database services deployed inside AWS.',
-    mark: 'OR',
-    color: 'from-red-500 to-rose-600',
-  },
-  {
-    name: 'Google Cloud Arcade Program',
-    issuer: 'Google Cloud',
-    status: 'In progress',
-    description: 'Hands-on Google Cloud labs across Cloud Functions, Compute Engine, BigQuery, IAM and serverless apps.',
-    mark: 'GC',
-    color: 'from-emerald-500 to-yellow-400',
-    href: socials.cloudSkills,
-  },
+  { name: 'Fabric Analytics Engineer Associate (DP-600)', issuer: 'Microsoft', lens: ['data'], href: '' },
+  { name: 'OCI 2025 DevOps Professional', issuer: 'Oracle', lens: ['software'], href: drive('16cfN0V_D6TYmm7Fa7Mm-cph8JtBsyv1Q') },
+  { name: 'Database@AWS Architect Professional', issuer: 'Oracle', lens: ['data', 'software'], href: drive('1ttqp6FfEjzHBHMEefdtzr3iN4wZyVG0R') },
+  { name: 'OCI Generative AI', issuer: 'Oracle', lens: ['software', 'data'], href: '' },
+  { name: 'Google Ads Creative', issuer: 'Google', lens: ['marketing'], href: drive('1cpIHZCgcCW9VrGm85XO_OlqaLYcuEsO9') },
+  { name: 'Google Cloud Arcade (in progress)', issuer: 'Google Cloud', lens: ['software', 'data'], href: socials.cloudSkills },
+]
+
+export const virtualInternships = [
+  { name: 'Data Analytics using AI-LLMs', issuer: 'VOIS, AICTE', lens: ['data'], href: drive('1ed6y2uz0ovtcIrwmjyReNRBabBX8X2iY') },
+  { name: 'AI and Data Analytics', issuer: 'Shell, Edunet', lens: ['data'], href: drive('1oyJT4qI459nQCaQvXAv2ZO3yAV2g3H7X') },
+  { name: 'AI: Transformative Learning', issuer: 'Microsoft, SAP', lens: ['data', 'software'], href: drive('1MxhIUgMj5R29L0Ls0mrZ-69I8r7xjvXV') },
+  { name: 'Python Full Stack Developer', issuer: 'EduSkills, AICTE', lens: ['software'], href: drive('1UzPOipIXvLPeCrftGxB9qfGNBm3H1-0t') },
+  { name: 'Cyber Security', issuer: 'Edunet, AICTE', lens: ['software'], href: drive('1_r5PbltXtlxrbtZzTI34UlhCF9KqC9rW') },
+  { name: 'Cybersecurity', issuer: 'Palo Alto Networks', lens: ['software'], href: drive('1FmuCrP9J01MSGQzOaHUWzHYzFwLKRCXO') },
+]
+
+export const courses = [
+  { name: 'Software and Network Security (93/100)', issuer: 'C-DAC', lens: ['software'], href: drive('1hsA38JW_dqzoT9fJtvDf6-ZkQ-Uo6XFY') },
+  { name: 'Gen AI Academy', issuer: 'Google Cloud', lens: ['software', 'data'], href: drive('1r4DhQRSTKTVoLqvkhhZesVXSua4HN1Mx') },
+  { name: 'Machine Learning for Data Science', issuer: 'IBM', lens: ['data'], href: drive('1hCEwhXBuatP1TLse-e69S8hzgzB27Nh0') },
+  { name: 'Cloud Computing (AWS)', issuer: 'IIT Kanpur', lens: ['software', 'data'], href: drive('1eVBTx7Ki3MxGl-RUdNXuNWgus5bXRMeP') },
 ]
 
 export const achievements = [
-  {
-    icon: 'trophy',
-    title: 'Smart India Hackathon Finalist',
-    text: 'Reached the national finals building tech-based solutions under national mentorship.',
-  },
-  {
-    icon: 'paper',
-    title: '2 Research Papers Published',
-    text: 'One on an AI-powered academic timetable scheduler, one on the cybersecurity challenges faced by SMBs.',
-  },
-  {
-    icon: 'award',
-    title: 'Letter of Recommendation',
-    text: 'Earned at iGuru Consultancy for a Malaysian web-platform exploratory data analysis.',
-  },
-  {
-    icon: 'star',
-    title: '90% Mentor Rating',
-    text: 'For consistently high-quality analysis and insights during the data science internship.',
-  },
-  {
-    icon: 'cloud',
-    title: 'Google Cloud Arcade',
-    text: 'Advanced labs on Cloud Functions, Compute Engine, BigQuery, IAM and serverless apps.',
-    href: socials.cloudSkills,
-  },
-  {
-    icon: 'code',
-    title: 'Problem Solving on LeetCode',
-    text: 'Practising data structures and algorithms regularly.',
-    href: socials.leetcode,
-  },
+  { title: 'Smart India Hackathon finalist', text: 'Reached the national finals.' },
+  { title: 'Paper: AI-powered academic timetable scheduler', text: 'Published research.' },
+  { title: 'Paper: cybersecurity challenges faced by SMBs', text: 'Published research.' },
 ]
 
+export const education = [
+  { degree: 'B.E. Computer Engineering', school: 'Ajeenkya DY Patil School of Engineering, Pune', period: '2022 – 2026', score: '9.10 CGPA' },
+  { degree: 'Higher Secondary (HSC)', school: 'Creative Public School and Jr. College, Pune', period: '2022', score: '77.33%' },
+  { degree: 'Secondary School (SSC)', school: 'Sant Dnyaneshwar English Medium School, Pune', period: '2020', score: '87.40%' },
+]
+
+export const languages = 'English, German (B2), Hindi and Marathi'
+
 export const navLinks = [
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
-  { id: 'certifications', label: 'Certifications' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'background', label: 'Background' },
   { id: 'contact', label: 'Contact' },
 ]
