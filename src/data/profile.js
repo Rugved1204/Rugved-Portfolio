@@ -176,6 +176,7 @@ export const certifications = [
   { name: 'Database@AWS Architect Professional', issuer: 'Oracle', lens: ['data', 'software'], href: drive('1ttqp6FfEjzHBHMEefdtzr3iN4wZyVG0R') },
   { name: 'OCI Generative AI', issuer: 'Oracle', lens: ['software', 'data'], href: '' },
   { name: 'Google Ads Creative', issuer: 'Google', lens: ['marketing'], href: drive('1cpIHZCgcCW9VrGm85XO_OlqaLYcuEsO9') },
+  { name: 'Cybersecurity Entry-level Technician (PCCET)', issuer: 'Palo Alto Networks', lens: ['software'], href: '' },
   { name: 'Google Cloud Arcade (in progress)', issuer: 'Google Cloud', lens: ['software', 'data'], href: socials.cloudSkills },
 ]
 
@@ -207,7 +208,7 @@ export const education = [
   { degree: 'Secondary School (SSC)', school: 'Sant Dnyaneshwar English Medium School, Pune', period: '2020', score: '87.40%' },
 ]
 
-export const languages = 'English, German (B2), Hindi and Marathi'
+export const languages = 'English, German (A1), Hindi and Marathi'
 
 export const navLinks = [
   { id: 'experience', label: 'Experience' },
