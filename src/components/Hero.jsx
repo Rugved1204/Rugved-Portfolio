@@ -28,7 +28,7 @@ export default function Hero() {
             <p className="text-lg font-semibold">{profile.name}, {profile.title}</p>
           </div>
 
-          <h1 className="mt-5 text-[2.6rem] font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-[4.25rem]">
+          <h1 className="mt-5 text-[2.6rem] font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-[3.5rem] xl:text-[4.25rem]">
             {Object.entries(lenses).map(([key, { line, label }]) => (
               <button
                 key={key}

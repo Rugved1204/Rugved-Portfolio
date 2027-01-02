@@ -17,7 +17,7 @@ export default function SnippetDemo() {
   return (
     <>
       <div className="min-h-[8.5rem] rounded-lg bg-paper p-4" aria-label="Search result preview">
-        <p className="text-sm text-muted">rugved-gaikwad-portfolio.vercel.app</p>
+        <p className="text-sm text-muted">rugvedgaikwad.vercel.app</p>
         <p className="mt-1 break-words text-lg font-medium leading-snug text-software">{cut(title, 60) || 'Your title'}</p>
         <p className="mt-1 break-words text-sm leading-relaxed text-muted">{cut(desc, 155) || 'Your description'}</p>
       </div>
