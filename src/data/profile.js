@@ -208,7 +208,7 @@ export const education = [
   { degree: 'Secondary School (SSC)', school: 'Sant Dnyaneshwar English Medium School, Pune', period: '2020', score: '87.40%' },
 ]
 
-export const languages = 'English, German (A1), Hindi and Marathi'
+export const languages = 'English, German (B2), Hindi and Marathi'
 
 export const navLinks = [
   { id: 'experience', label: 'Experience' },
